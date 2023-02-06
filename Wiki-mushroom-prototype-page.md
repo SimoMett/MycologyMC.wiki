@@ -1,0 +1,2 @@
+# [Species name]
+[ingame picture]
