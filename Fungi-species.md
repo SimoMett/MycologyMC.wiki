@@ -16,6 +16,14 @@
 - Terrain required: Grass
 - Grows in: Taiga biomes
 
+# PHANTOM_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading: 25
+- Spread boost: 1.0
+- Light level required: 15
+- Terrain required: Grass
+- Grows in: Taiga biomes
+
 # DYE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 25
