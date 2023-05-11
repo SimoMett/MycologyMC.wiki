@@ -118,7 +118,7 @@ Can be put in a furnace to get a quartz shard.
 - Terrain required: 
 - Grows in: 
 
-Can be put in a furnace to get a lapislazzuli shard.
+Can be put in a furnace to get a lapislazuli shard.
 
 # REDSTONE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
@@ -151,7 +151,7 @@ Can be put in a furnace to get a copper nugget.
 Can be put in a furnace to get an iron nugget.
 
 # DIAMOND_FUNGUS
-![2023-02-06_23 48 28](https://user-images.githubusercontent.com/22682162/217105799-364d2fef-c0e8-4696-9e3b-773db24e652e.png)
+![2023-02-06_23 48 28](773db24e652e.png)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
