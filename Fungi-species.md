@@ -90,7 +90,7 @@ Can be put in a furnace to get a small emerald shard.
 
 Can be put in a furnace to get glowstone dust.
 
-# GOLD_FUNGUS
+# Galerina aurata
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -100,7 +100,7 @@ Can be put in a furnace to get glowstone dust.
 
 Can be put in a furnace to get a gold nugget.
 
-# QUARTZ_FUNGUS
+# Bolbitius silex
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -110,7 +110,7 @@ Can be put in a furnace to get a gold nugget.
 
 Can be put in a furnace to get a quartz shard.
 
-# LAPIS_FUNGUS
+# Russula lazula
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -130,7 +130,7 @@ Can be put in a furnace to get a lapislazuli shard.
 
 Can be put in a furnace to get redstone dust.
 
-# COPPER_FUNGUS
+# Amanita cuprea
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
