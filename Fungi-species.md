@@ -161,7 +161,7 @@ Can be put in a furnace to get an iron nugget.
 Can be put in a furnace to get a small diamond.
 
 # EXPERIENCE_FUNGUS
-![2023-02-06_23 48 28](url.png)
+![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
