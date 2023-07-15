@@ -340,16 +340,6 @@ Can be burnt in a furnace to get blazing powder.
 - Terrain required:
 - Grows in: 
 
-## WITHER_FUNGUS
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in:
-
-WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
-
 ## END_FUNGUS
 ![2023-05-31_13 59 00](https://github.com/SimoMett/MycologyMC/assets/22682162/d7245e4a-3298-40bb-8c2e-f46143dac385)
 - Spreading:
@@ -365,3 +355,14 @@ WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
 - Light level required:
 - Terrain required: 
 - Grows in: End dimension
+
+# Toxic fungi
+## WITHER_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
