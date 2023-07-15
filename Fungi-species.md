@@ -211,6 +211,8 @@ Can be cooked into sugar or brewed to obtain speed potions.
 
 Can be cooked to obtain slime balls.
 
+# Materials fungi
+TODO
 # Minerals fungi
 ## COAL_FUNGUS
 ![2023-02-06_23 48 28](url.png)
