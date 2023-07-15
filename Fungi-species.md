@@ -365,7 +365,7 @@ Can be burnt in a furnace to get blazing powder.
 - Terrain required: 
 - Grows in:
 
-Poisonous.
+Poisonous. Not to be confused with the Amanita rubra.
 
 ## Sarcosphaera arescens
 ![2023-02-06_23 48 28](url.png)
