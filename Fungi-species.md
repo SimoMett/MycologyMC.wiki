@@ -1,4 +1,5 @@
-# Amanita rubra
+# Colors fungi
+## Amanita rubra
 ![2023-02-06_23 48 28](https://user-images.githubusercontent.com/22682162/217105799-364d2fef-c0e8-4696-9e3b-773db24e652e.png)
 - Spreading: 25
 - Spread boost: 1.0
@@ -8,29 +9,7 @@
 
 Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
-## My whishlist
-
-# FERTILIZING_FUNGUS
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
-
-# PHANTOM_FUNGUS
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required
-- Grows in:
-
-Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
-
-# DYE_FUNGUS
+## DYE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -40,7 +19,29 @@ Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
 
 Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
 
-# SUGAR_FUNGUS
+# Other fungi
+## FERTILIZING_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
+
+## PHANTOM_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required
+- Grows in:
+
+Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
+
+# Edible fungi
+## SUGAR_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost: 
@@ -50,7 +51,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 
 Can be cooked into sugar or brewed to obtain speed potions.
 
-# SLIME_FUNGUS
+## SLIME_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -60,7 +61,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 
 Can be cooked to obtain slime balls.
 
-# COAL_FUNGUS
+## COAL_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -70,7 +71,7 @@ Can be cooked to obtain slime balls.
 
 Can be put in a furnace to get coal.
 
-# EMERALD_FUNGUS
+## EMERALD_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -80,7 +81,7 @@ Can be put in a furnace to get coal.
 
 Can be put in a furnace to get a small emerald shard.
 
-# GLOWSTONE_FUNGUS
+## GLOWSTONE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -90,7 +91,7 @@ Can be put in a furnace to get a small emerald shard.
 
 Can be put in a furnace to get glowstone dust.
 
-# Galerina aurata
+## Galerina aurata
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -100,7 +101,7 @@ Can be put in a furnace to get glowstone dust.
 
 Can be put in a furnace to get a gold nugget.
 
-# Bolbitius silex
+## Bolbitius silex
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -110,7 +111,7 @@ Can be put in a furnace to get a gold nugget.
 
 Can be put in a furnace to get a quartz shard.
 
-# Russula lazula
+## Russula lazula
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -120,7 +121,7 @@ Can be put in a furnace to get a quartz shard.
 
 Can be put in a furnace to get a lapislazuli shard.
 
-# REDSTONE_FUNGUS
+## REDSTONE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -130,7 +131,7 @@ Can be put in a furnace to get a lapislazuli shard.
 
 Can be put in a furnace to get redstone dust.
 
-# Amanita cuprea
+## Amanita cuprea
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -140,7 +141,7 @@ Can be put in a furnace to get redstone dust.
 
 Can be put in a furnace to get a copper nugget.
 
-# IRON_FUNGUS
+## IRON_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -150,7 +151,7 @@ Can be put in a furnace to get a copper nugget.
 
 Can be put in a furnace to get an iron nugget.
 
-# DIAMOND_FUNGUS
+## DIAMOND_FUNGUS
 ![2023-02-06_23 48 28](773db24e652e.png)
 - Spreading: 
 - Spread boost: 
@@ -160,7 +161,7 @@ Can be put in a furnace to get an iron nugget.
 
 Can be put in a furnace to get a small diamond.
 
-# EXPERIENCE_FUNGUS
+## EXPERIENCE_FUNGUS
 ![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
 - Spreading: 
 - Spread boost: 
@@ -170,7 +171,7 @@ Can be put in a furnace to get a small diamond.
 
 Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
-# BLAZE_FUNGUS
+## BLAZE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -180,7 +181,7 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
 Can be burnt in a furnace to get blazing powder.
 
-# NETHERITE_FUNGUS
+## NETHERITE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -188,7 +189,7 @@ Can be burnt in a furnace to get blazing powder.
 - Terrain required:
 - Grows in: 
 
-# WITHER_FUNGUS
+## WITHER_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -198,7 +199,7 @@ Can be burnt in a furnace to get blazing powder.
 
 WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
 
-# END_FUNGUS
+## END_FUNGUS
 ![2023-05-31_13 59 00](https://github.com/SimoMett/MycologyMC/assets/22682162/d7245e4a-3298-40bb-8c2e-f46143dac385)
 - Spreading:
 - Spread boost: 
@@ -206,7 +207,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
 - Terrain required: 
 - Grows in: End dimension
 
-# ENDER_FUNGUS
+## ENDER_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost: 
