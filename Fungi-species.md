@@ -357,7 +357,17 @@ Can be burnt in a furnace to get blazing powder.
 - Grows in: End dimension
 
 # Toxic fungi
-## WITHER_FUNGUS
+## Amanita phalloides
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Poisonous.
+
+## Sarcosphaera arescens
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
