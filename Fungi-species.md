@@ -9,6 +9,156 @@
 
 Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
+## ORANGE_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## YELLOW_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## LIME_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## GREEN_lactarius
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## CYAN_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## LIGHTBLUE_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## BLUE_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## VIOLET_ovulus
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## MAGENTA_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## PINK_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## BROWN_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## BLACK_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## GREY_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## LIGHTGREY_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## WHITE_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
 ## DYE_FUNGUS
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
