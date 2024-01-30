@@ -39,7 +39,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## GREEN_lactarius
+## Lactarius viridis
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
