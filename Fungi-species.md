@@ -1,6 +1,6 @@
 # Overworld fungi
 ## Agaricus campestris
-![2023-02-06_23 48 28](url.png)
+![2025-06-15_17 16 03](https://github.com/user-attachments/assets/a5f7edaa-c3e3-409c-bc87-0ca16a641176)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
