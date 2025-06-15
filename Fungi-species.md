@@ -120,6 +120,7 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 
 # Nether fungi
 ## Agaricus animi
+![2025-06-15_17 32 23](https://github.com/user-attachments/assets/13d32029-be84-46bf-ba11-30cf68e6ceca)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -127,6 +128,7 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 - Grows in:
 
 ## Chalciporus infernalis
+![2025-06-15_17 34 22](https://github.com/user-attachments/assets/fa66a15a-1755-4e11-b8dd-0acd3e6195df)
 - Spreading:
 - Spread boost:
 - Light level required:
