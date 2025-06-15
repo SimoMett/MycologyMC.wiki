@@ -26,7 +26,7 @@ Not edible nor distillable.
 - Grows in: 
 
 ## Boletus edulis
-![2023-02-06_23 48 28](url.png)
+![2024-02-12_11 44 07](https://github.com/user-attachments/assets/c3287c9e-0291-4e43-bf7e-86f38775fa50)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
