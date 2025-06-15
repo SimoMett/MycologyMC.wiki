@@ -102,7 +102,7 @@ Not edible nor distillable.
 - Grows in:
 
 ## Bolbitius profundorum
-
+![2025-06-15_17 38 26](https://github.com/user-attachments/assets/e5914c7f-b351-4f76-bdbd-5fd7bcdd9eab)
 - Spreading:
 - Spread boost:
 - Light level required:
