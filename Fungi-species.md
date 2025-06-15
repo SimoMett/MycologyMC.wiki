@@ -9,7 +9,7 @@
 
 Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
-## ORANGE_FUNGUS
+## Laccaria lutea
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -19,7 +19,7 @@ Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
 Not edible nor distillable.
 
-## YELLOW_FUNGUS
+## Hygrocybe pratensis
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -29,7 +29,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## LIME_FUNGUS
+## Cantharellus viridis
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -39,7 +39,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## Lactarius viridis
+## Lactarius virens
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -49,7 +49,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## CYAN_FUNGUS
+## Russula cyanea
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -59,7 +59,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## LIGHTBLUE_FUNGUS
+## Leccinum caelestis
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -69,7 +69,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## BLUE_FUNGUS
+## Boletellus caeruleus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -79,7 +79,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## VIOLET_ovulus
+## Ovulus violaceus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -89,7 +89,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## MAGENTA_FUNGUS
+## Russula fuchsia
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -99,7 +99,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## PINK_FUNGUS
+## Hygrophorus rosaceus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -109,7 +109,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## BROWN_FUNGUS
+## Bolbitius fuscus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -119,7 +119,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## BLACK_FUNGUS
+## Coprinus comatus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -129,7 +129,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## GREY_FUNGUS
+## Boletellus cineraceus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -139,7 +139,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## LIGHTGREY_FUNGUS
+## Craterellus pallidus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -149,7 +149,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## WHITE_FUNGUS
+## Laccaria candida
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -159,7 +159,7 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## DYE_FUNGUS
+## Galerina colorata
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -170,7 +170,7 @@ Not edible nor distillable.
 Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
 
 # Other fungi
-## FERTILIZING_FUNGUS
+## Leccinum fertilis
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -180,7 +180,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 
 Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
 
-## PHANTOM_FUNGUS
+## PHANTOM_FUNGUS (not yet developed)
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -201,7 +201,68 @@ Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
 
 Can be cooked into sugar or brewed to obtain speed potions.
 
-## SLIME_FUNGUS
+# Materials fungi
+## Polyporus ligneus
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Laccaria cretae
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Tricholomopsis fundamentorum
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Hygrocybe dioritis
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Ovulus calcareus
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Xerocomus osseus
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in:
+
+Can be cooked to obtain .....
+
+## Laccaria viscida
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -211,10 +272,8 @@ Can be cooked into sugar or brewed to obtain speed potions.
 
 Can be cooked to obtain slime balls.
 
-# Materials fungi
-TODO
 # Minerals fungi
-## COAL_FUNGUS
+## Leccinum carbonis
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -224,7 +283,7 @@ TODO
 
 Can be put in a furnace to get coal.
 
-## EMERALD_FUNGUS
+## Craterellus smaragdi
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -234,7 +293,7 @@ Can be put in a furnace to get coal.
 
 Can be put in a furnace to get a small emerald shard.
 
-## GLOWSTONE_FUNGUS
+## Galerina luminosa
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -274,7 +333,7 @@ Can be put in a furnace to get a quartz shard.
 
 Can be put in a furnace to get a lapislazuli shard.
 
-## REDSTONE_FUNGUS
+## Russula concitata
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -294,7 +353,7 @@ Can be put in a furnace to get redstone dust.
 
 Can be put in a furnace to get a copper nugget.
 
-## IRON_FUNGUS
+## Xerocomus ferrugineus
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -304,7 +363,7 @@ Can be put in a furnace to get a copper nugget.
 
 Can be put in a furnace to get an iron nugget.
 
-## DIAMOND_FUNGUS
+## Leccinum adamantinus
 ![2023-02-06_23 48 28](773db24e652e.png)
 - Spreading: 
 - Spread boost: 
@@ -314,7 +373,7 @@ Can be put in a furnace to get an iron nugget.
 
 Can be put in a furnace to get a small diamond.
 
-## EXPERIENCE_FUNGUS
+## Galerina peritia
 ![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
 - Spreading: 
 - Spread boost: 
@@ -324,7 +383,7 @@ Can be put in a furnace to get a small diamond.
 
 Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
-## BLAZE_FUNGUS
+## Boletellus fulgens
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -334,14 +393,6 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
 Can be burnt in a furnace to get blazing powder.
 
-## NETHERITE_FUNGUS
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required:
-- Grows in: 
-
 ## END_FUNGUS
 ![2023-05-31_13 59 00](https://github.com/SimoMett/MycologyMC/assets/22682162/d7245e4a-3298-40bb-8c2e-f46143dac385)
 - Spreading:
@@ -350,7 +401,7 @@ Can be burnt in a furnace to get blazing powder.
 - Terrain required: 
 - Grows in: End dimension
 
-## ENDER_FUNGUS
+## Boletellus choruum
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost: 
@@ -377,4 +428,4 @@ Poisonous. Not to be confused with the Amanita rubra.
 - Terrain required: 
 - Grows in:
 
-WARNING Lethal! Use with a filtered mask. Its spores give wither effect.
+WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
