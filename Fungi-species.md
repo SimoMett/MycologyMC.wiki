@@ -86,7 +86,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Lactarius proleferens
-![2023-02-06_23 48 28](url.png)
+![2025-06-15_17 36 14](https://github.com/user-attachments/assets/ce6a3f31-de7f-4f07-bdd5-4a85040e4448)
 - Spreading:
 - Spread boost:
 - Light level required:
