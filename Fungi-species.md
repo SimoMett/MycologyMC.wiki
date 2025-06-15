@@ -26,7 +26,7 @@ Not edible nor distillable.
 - Grows in: 
 
 ## Boletus edulis
-![2024-02-12_11 44 07](https://github.com/user-attachments/assets/c3287c9e-0291-4e43-bf7e-86f38775fa50)
+![2025-06-15_17 27 41](https://github.com/user-attachments/assets/f202f8b3-c036-4a0e-a53b-34b7d0436d4d)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -66,7 +66,7 @@ Not edible nor distillable.
 - Grows in: 
 
 ## Hygrocybe pratensis
-![2023-02-06_23 48 28](url.png)
+![2025-06-15_17 24 23](https://github.com/user-attachments/assets/544beea7-25d4-413e-86fb-c11bbc6bdcaf)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -76,7 +76,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Boletellus caeruleus
-![2023-02-06_23 48 28](url.png)
+![2025-06-15_17 28 31](https://github.com/user-attachments/assets/c68de3ca-1c2a-4c27-a735-7d8db4d92d06)
 - Spreading:
 - Spread boost:
 - Light level required:
