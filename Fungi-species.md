@@ -1,3 +1,124 @@
+# Overworld fungi
+## Agaricus campestris
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Lactarius virens
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## Leccinum versipelle
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Boletus edulis
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Suillus granulatus
+![2025-01-12_14 49 39_2](https://github.com/user-attachments/assets/273e1a47-4b09-452f-ae3b-395020669621)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Chalciporus piperatus
+![2025-01-12_15 21 30_2](https://github.com/user-attachments/assets/9b7e9d7f-3a44-4434-9c39-1358f5366fdb)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Amanita muscaria
+![2025-01-15_22 36 22_2](https://github.com/user-attachments/assets/0f29f712-c4a7-42a6-9e09-9c6e1ebf6147)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Amanita phalloides
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: Grass
+- Grows in: 
+
+## Hygrocybe pratensis
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## Boletellus caeruleus
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable.
+
+## Lactarius proleferens
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+## Hygrophorus niveus
+![2024-03-20_16 04 05_2](https://github.com/user-attachments/assets/91773f56-7e1e-429d-b06d-ae57fdefd2c7)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+## Bolbitius profundorum
+
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+
+## Coprinus caecans
+No one has been able to take a picture of it yet. Whoever tried got blinded.
+
+- Spreading: unknown
+- Spread boost: unknown
+- Light level required: 10 (estimated)
+- Terrain required: 
+- Grows in:
+
 # Colors fungi
 ## Amanita rubra
 ![2023-02-06_23 48 28](https://user-images.githubusercontent.com/22682162/217105799-364d2fef-c0e8-4696-9e3b-773db24e652e.png)
@@ -19,27 +140,7 @@ Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
 Not edible nor distillable.
 
-## Hygrocybe pratensis
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in:
-
-Not edible nor distillable.
-
 ## Cantharellus viridis
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in:
-
-Not edible nor distillable.
-
-## Lactarius virens
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
@@ -60,16 +161,6 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Leccinum caelestis
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in:
-
-Not edible nor distillable.
-
-## Boletellus caeruleus
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
