@@ -18,7 +18,7 @@
 Not edible nor distillable.
 
 ## Leccinum versipelle
-![2023-02-06_23 48 28](url.png)
+![2025-06-15_17 21 13](https://github.com/user-attachments/assets/be8bbbe9-43d8-4272-bd11-f662e4d67750)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
