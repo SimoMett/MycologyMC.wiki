@@ -109,7 +109,6 @@ Not edible nor distillable.
 - Terrain required:
 - Grows in:
 
-
 ## Coprinus caecans
 No one has been able to take a picture of it yet. Whoever tried got blinded.
 
@@ -118,6 +117,38 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 - Light level required: 10 (estimated)
 - Terrain required: 
 - Grows in:
+
+# Nether fungi
+## Agaricus animi
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+## Chalciporus infernalis
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+# End fungi
+## Agaricus transdimensionalis
+![2023-05-31_13 59 00](https://github.com/SimoMett/MycologyMC/assets/22682162/d7245e4a-3298-40bb-8c2e-f46143dac385)
+- Spreading:
+- Spread boost: 
+- Light level required:
+- Terrain required: 
+- Grows in: End dimension
+
+## Boletellus choruum
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost: 
+- Light level required:
+- Terrain required: 
+- Grows in: End dimension
 
 # Colors fungi
 ## Amanita rubra
@@ -483,22 +514,6 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 - Grows in:
 
 Can be burnt in a furnace to get blazing powder.
-
-## END_FUNGUS
-![2023-05-31_13 59 00](https://github.com/SimoMett/MycologyMC/assets/22682162/d7245e4a-3298-40bb-8c2e-f46143dac385)
-- Spreading:
-- Spread boost: 
-- Light level required:
-- Terrain required: 
-- Grows in: End dimension
-
-## Boletellus choruum
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost: 
-- Light level required:
-- Terrain required: 
-- Grows in: End dimension
 
 # Toxic fungi
 ## Amanita phalloides
