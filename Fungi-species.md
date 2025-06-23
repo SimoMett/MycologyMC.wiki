@@ -285,16 +285,6 @@ Not edible nor distillable.
 
 Not edible nor distillable.
 
-## Galerina colorata
-![2025-06-23_20 47 59](https://github.com/user-attachments/assets/97881594-1f5e-409e-88dd-28eb0fd2e048)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in:
-
-Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
-
 # Materials fungi
 ## Polyporus ligneus
 ![2025-06-23_20 49 18](https://github.com/user-attachments/assets/0d44896d-f158-4cf2-9e06-0c04c4a39e54)
@@ -386,17 +376,6 @@ Not edible nor distillable. When planted, its spores help nearby crops to grow f
 - Grows in:
 
 Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
-
-# Edible fungi
-## Laccaria dulcis
-![2025-06-23_20 51 00](https://github.com/user-attachments/assets/0a1b4d33-7e64-451e-a50c-35879a944d47)
-- Spreading:
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Can be cooked into sugar or brewed to obtain speed potions.
 
 # Minerals fungi
 ## Leccinum carbonis
@@ -509,15 +488,185 @@ Can be put in a furnace to get a small diamond.
 
 Can be put in a furnace to get a small emerald shard.
 
+## Bolbitius silex
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be put in a furnace to get a quartz shard.
+
 # Benefic branch
+
+## Lactarius delicious
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Laccaria dulcis
+![2025-06-23_20 51 00](https://github.com/user-attachments/assets/0a1b4d33-7e64-451e-a50c-35879a944d47)
+- Spreading:
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be cooked into sugar or brewed to obtain speed potions.
+
+## Noble boletus squisitus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Boletus salubrium
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Suillus roborans
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Lactarius agilis
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Craterellus cornucopioides
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
 
 # Alcoholic branch
 
+## Hygrocybe saccharoidis
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Coprinus ebrius
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Cortinarius venenatus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
 # Toxic branch
+
+## Xerocomus exhaustus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
 
 # Psico branch
 
+## Hygrophorus medens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Ovulus pavoris
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Psilocybe baeocystis
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Tricholomopsis sensibilis
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
 # Environmental branch
+
+## Galerina gelans
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
 
 # Nether branch
 
@@ -531,6 +680,16 @@ Can be put in a furnace to get a small emerald shard.
 
 Can be burnt in a furnace to get blazing powder.
 
+## Amanita lacrimosa
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
 ## Sarcosphaera arescens
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
@@ -543,9 +702,119 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 
 # End branch
 
+## Tricholomopsis evanescens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Chalciporus rapiens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Ovulus expeditus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Bolbitius dirigens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
 # Nature branch
 
+## Craterellus cacao
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Imlera agricola
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Suillus florens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## leccinum fertilis
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
 # Mutant branch
+
+## Galerina colorata
+![2025-06-23_20 47 59](https://github.com/user-attachments/assets/97881594-1f5e-409e-88dd-28eb0fd2e048)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in:
+
+Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
+
+## Cordyceps malignus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Pleurotus carnivorus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
 
 # Energetic branch
 
@@ -559,17 +828,17 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 
 Can be put in a furnace to get glowstone dust.
 
-## Bolbitius silex
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
+## Polyporus irruens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
 - Grows in: 
 
-Can be put in a furnace to get a quartz shard.
+...
 
-# Existenstial branch
+# Existential branch
 
 ## Galerina peritia
 ![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
@@ -580,6 +849,36 @@ Can be put in a furnace to get a quartz shard.
 - Grows in: 
 
 Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
+
+## Agaricus fortunatus
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Chalciporus studens
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
+
+## Russula docta
+![2025-06-23_20 57 25](url)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
+- Grows in: 
+
+...
 
 # Magic fungi
 
