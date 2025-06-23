@@ -65,6 +65,8 @@ Not edible nor distillable.
 - Terrain required: Grass
 - Grows in: 
 
+Poisonous. Not to be confused with the Amanita rubra.
+
 ## Hygrocybe pratensis
 ![2025-06-15_17 24 23](https://github.com/user-attachments/assets/544beea7-25d4-413e-86fb-c11bbc6bdcaf)
 - Spreading:
@@ -407,45 +409,55 @@ Can be cooked into sugar or brewed to obtain speed potions.
 
 Can be put in a furnace to get coal.
 
-## Craterellus smaragdi
+## Xerocomus ferrugineus
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be put in a furnace to get an iron nugget.
+
+## Amanita cuprea
 ![2023-02-06_23 48 28](url.png)
 - Spreading:
 - Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in: 
-
-Can be put in a furnace to get a small emerald shard.
-
-## Galerina luminosa
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
 - Light level required: 
 - Terrain required: 
 - Grows in: 
 
-Can be put in a furnace to get glowstone dust.
+Can be put in a furnace to get a copper nugget.
 
-## Galerina aurata
+## Hygrocybe tophi
 ![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
+- Spreading:
+- Spread boost:
 - Light level required: 
 - Terrain required: 
 - Grows in: 
 
-Can be put in a furnace to get a gold nugget.
+...
 
-## Bolbitius silex
+## Suillus amethystis
 ![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
+- Spreading:
+- Spread boost:
 - Light level required: 
 - Terrain required: 
 - Grows in: 
 
-Can be put in a furnace to get a quartz shard.
+...
+
+## Xerocomus gemmans
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+...
 
 ## Russula lazula
 ![2023-02-06_23 48 28](url.png)
@@ -467,17 +479,7 @@ Can be put in a furnace to get a lapislazuli shard.
 
 Can be put in a furnace to get redstone dust.
 
-## Amanita cuprea
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Can be put in a furnace to get a copper nugget.
-
-## Xerocomus ferrugineus
+## Galerina aurata
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
 - Spread boost: 
@@ -485,7 +487,7 @@ Can be put in a furnace to get a copper nugget.
 - Terrain required: 
 - Grows in: 
 
-Can be put in a furnace to get an iron nugget.
+Can be put in a furnace to get a gold nugget.
 
 ## Leccinum adamantinus
 ![2023-02-06_23 48 28](773db24e652e.png)
@@ -497,15 +499,27 @@ Can be put in a furnace to get an iron nugget.
 
 Can be put in a furnace to get a small diamond.
 
-## Galerina peritia
-![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
+## Craterellus smaragdi
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required:
 - Grows in: 
 
-Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
+Can be put in a furnace to get a small emerald shard.
+
+#Benefic branch
+
+#Alcoholic branch
+
+# Toxic branch
+
+#Psico branch
+
+#Environmental branch
+
+#Nether branch
 
 ## Boletellus fulgens
 ![2023-02-06_23 48 28](url.png)
@@ -517,17 +531,6 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
 Can be burnt in a furnace to get blazing powder.
 
-# Toxic fungi
-## Amanita phalloides
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in:
-
-Poisonous. Not to be confused with the Amanita rubra.
-
 ## Sarcosphaera arescens
 ![2023-02-06_23 48 28](url.png)
 - Spreading: 
@@ -537,3 +540,69 @@ Poisonous. Not to be confused with the Amanita rubra.
 - Grows in:
 
 WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
+
+#End branch
+
+#Nature branch
+
+#Mutant branch
+
+#Energetic branch
+
+## Galerina luminosa
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be put in a furnace to get glowstone dust.
+
+## Bolbitius silex
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be put in a furnace to get a quartz shard.
+
+# Existenstial branch
+
+## Galerina peritia
+![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
+
+# Magic fungi
+
+## Lactarius curans
+![2023-05-17_21 06 52](url)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+## Polyporus exsceletro
+![2023-05-17_21 06 52](url)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+## Boletus parcens
+![2023-05-17_21 06 52](url)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
