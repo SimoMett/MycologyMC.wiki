@@ -166,7 +166,7 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 
 ## Laccaria lutea
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 45 19](https://github.com/user-attachments/assets/b7f3818f-630a-4c30-8b95-70491fd2f6c7)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -176,7 +176,7 @@ Not edible. Can be distilled in a brewing stand to obtain a poison potion.
 Not edible nor distillable.
 
 ## Cantharellus viridis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 46 18](https://github.com/user-attachments/assets/cdabcc52-4944-4f7b-b630-b41bdb343d76)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -186,7 +186,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Russula cyanea
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 46 31](https://github.com/user-attachments/assets/71e63dfb-c873-47b0-a5cf-d138a45f0500)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -196,7 +196,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Leccinum caelestis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 46 40](https://github.com/user-attachments/assets/caa9032a-3bed-4e8a-869b-81260fce3160)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -206,7 +206,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Ovulus violaceus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 46 50](https://github.com/user-attachments/assets/43aa6201-552d-4948-ac4f-5d9cf6226feb)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -216,7 +216,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Russula fuchsia
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 46 58](https://github.com/user-attachments/assets/28a60d65-856a-42cf-a4c9-873c0b74958b)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -226,7 +226,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Hygrophorus rosaceus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 10](https://github.com/user-attachments/assets/57e79489-ac14-432e-84ee-e573c21a9fe4)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -236,7 +236,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Bolbitius fuscus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_21 01 17](https://github.com/user-attachments/assets/2f76e20c-afe1-46fd-9d68-94fc31374041)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -246,7 +246,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Coprinus comatus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 19](https://github.com/user-attachments/assets/80669f75-d1f3-40b6-802a-a1becf55a15e)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -256,7 +256,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Boletellus cineraceus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 27](https://github.com/user-attachments/assets/b34d5fc8-89d4-4867-a851-97d066a210e0)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -266,7 +266,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Craterellus pallidus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 53](https://github.com/user-attachments/assets/f25bcde0-8ace-4368-a4cc-d562fe023afc)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -276,7 +276,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Laccaria candida
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 56](https://github.com/user-attachments/assets/d8f27f3c-8272-41af-b820-9ac6afdf0edd)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -286,7 +286,7 @@ Not edible nor distillable.
 Not edible nor distillable.
 
 ## Galerina colorata
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 47 59](https://github.com/user-attachments/assets/97881594-1f5e-409e-88dd-28eb0fd2e048)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -297,7 +297,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 
 # Materials fungi
 ## Polyporus ligneus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 49 18](https://github.com/user-attachments/assets/0d44896d-f158-4cf2-9e06-0c04c4a39e54)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -307,7 +307,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 Can be cooked to obtain .....
 
 ## Laccaria cretae
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 49 26](https://github.com/user-attachments/assets/d3180e03-1c9a-4325-8147-8440b61222b5)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -317,7 +317,7 @@ Can be cooked to obtain .....
 Can be cooked to obtain .....
 
 ## Tricholomopsis fundamentorum
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 49 46](https://github.com/user-attachments/assets/c208e79a-e845-4f90-a83c-cf8c622ff788)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -327,7 +327,7 @@ Can be cooked to obtain .....
 Can be cooked to obtain .....
 
 ## Hygrocybe dioritis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 49 57](https://github.com/user-attachments/assets/420cf0d3-b859-4edc-bdd5-5f746d5a6ceb)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -337,7 +337,7 @@ Can be cooked to obtain .....
 Can be cooked to obtain .....
 
 ## Ovulus calcareus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 50 06](https://github.com/user-attachments/assets/9d1dfc10-6ddd-47e9-88a7-568fefa93cdc)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -347,7 +347,7 @@ Can be cooked to obtain .....
 Can be cooked to obtain .....
 
 ## Xerocomus osseus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 50 13](https://github.com/user-attachments/assets/6cc694f4-9eec-48a1-b84c-70bb0e27f0f9)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -357,7 +357,7 @@ Can be cooked to obtain .....
 Can be cooked to obtain .....
 
 ## Laccaria viscida
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 50 20](https://github.com/user-attachments/assets/40f4cb0c-86c3-4a00-be9f-1d8b4fc3cabf)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -368,7 +368,7 @@ Can be cooked to obtain slime balls.
 
 # Other fungi
 ## Leccinum fertilis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 50 37](https://github.com/user-attachments/assets/31e1f08e-59d0-49ea-a814-d2319f4f8a26)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -388,8 +388,8 @@ Not edible nor distillable. When planted, its spores help nearby crops to grow f
 Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
 
 # Edible fungi
-## SUGAR_FUNGUS
-![2023-02-06_23 48 28](url.png)
+## Laccaria dulcis
+![2025-06-23_20 51 00](https://github.com/user-attachments/assets/0a1b4d33-7e64-451e-a50c-35879a944d47)
 - Spreading:
 - Spread boost: 
 - Light level required: 
@@ -400,7 +400,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 
 # Minerals fungi
 ## Leccinum carbonis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 26](https://github.com/user-attachments/assets/d6f7ce28-80c1-4d52-90ee-5727c3f39710)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -410,7 +410,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 Can be put in a furnace to get coal.
 
 ## Xerocomus ferrugineus
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 32](https://github.com/user-attachments/assets/86352a05-8a56-477b-98fa-708a91a85c60)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -420,7 +420,7 @@ Can be put in a furnace to get coal.
 Can be put in a furnace to get an iron nugget.
 
 ## Amanita cuprea
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 35](https://github.com/user-attachments/assets/741a2b8f-ade0-435a-ab45-5d7dda113251)
 - Spreading:
 - Spread boost:
 - Light level required: 
@@ -430,7 +430,7 @@ Can be put in a furnace to get an iron nugget.
 Can be put in a furnace to get a copper nugget.
 
 ## Hygrocybe tophi
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 37](https://github.com/user-attachments/assets/4991b848-9f9f-472c-ae9a-a64e574b6237)
 - Spreading:
 - Spread boost:
 - Light level required: 
@@ -440,7 +440,7 @@ Can be put in a furnace to get a copper nugget.
 ...
 
 ## Suillus amethystis
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 40](https://github.com/user-attachments/assets/70459abe-27f3-4901-83b4-f307d3f19467)
 - Spreading:
 - Spread boost:
 - Light level required: 
@@ -450,7 +450,7 @@ Can be put in a furnace to get a copper nugget.
 ...
 
 ## Xerocomus gemmans
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 47](https://github.com/user-attachments/assets/55fbeb33-9f0e-4189-8372-022af228f675)
 - Spreading:
 - Spread boost:
 - Light level required: 
@@ -460,7 +460,7 @@ Can be put in a furnace to get a copper nugget.
 ...
 
 ## Russula lazula
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 51](https://github.com/user-attachments/assets/4e6d11b3-de0a-41b3-ab6d-640ff9b2ed09)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -470,7 +470,7 @@ Can be put in a furnace to get a copper nugget.
 Can be put in a furnace to get a lapislazuli shard.
 
 ## Russula concitata
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 56 54](https://github.com/user-attachments/assets/c942bb20-2662-48fa-9a80-69f418fb5392)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -480,7 +480,7 @@ Can be put in a furnace to get a lapislazuli shard.
 Can be put in a furnace to get redstone dust.
 
 ## Galerina aurata
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 57 07](https://github.com/user-attachments/assets/b86df9bc-d5a2-4653-a260-0e378e1664f3)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -490,7 +490,7 @@ Can be put in a furnace to get redstone dust.
 Can be put in a furnace to get a gold nugget.
 
 ## Leccinum adamantinus
-![2023-02-06_23 48 28](773db24e652e.png)
+![2025-06-23_20 57 16](https://github.com/user-attachments/assets/df39a406-728f-43cf-bcb2-12c4dbd6c20a)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -500,7 +500,7 @@ Can be put in a furnace to get a gold nugget.
 Can be put in a furnace to get a small diamond.
 
 ## Craterellus smaragdi
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_20 57 25](https://github.com/user-attachments/assets/d07cd0de-3b1f-40c1-8ae6-dcab92465bac)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -509,17 +509,17 @@ Can be put in a furnace to get a small diamond.
 
 Can be put in a furnace to get a small emerald shard.
 
-#Benefic branch
+# Benefic branch
 
-#Alcoholic branch
+# Alcoholic branch
 
 # Toxic branch
 
-#Psico branch
+# Psico branch
 
-#Environmental branch
+# Environmental branch
 
-#Nether branch
+# Nether branch
 
 ## Boletellus fulgens
 ![2023-02-06_23 48 28](url.png)
@@ -541,13 +541,13 @@ Can be burnt in a furnace to get blazing powder.
 
 WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 
-#End branch
+# End branch
 
-#Nature branch
+# Nature branch
 
-#Mutant branch
+# Mutant branch
 
-#Energetic branch
+# Energetic branch
 
 ## Galerina luminosa
 ![2023-02-06_23 48 28](url.png)
