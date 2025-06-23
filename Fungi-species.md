@@ -147,7 +147,7 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 - Grows in: End dimension
 
 ## Boletellus choruum
-![2023-02-06_23 48 28](url.png)
+![2025-06-23_21 32 00](https://github.com/user-attachments/assets/a2310237-77db-47b5-bf2f-6fc9b75d1439)
 - Spreading:
 - Spread boost: 
 - Light level required:
