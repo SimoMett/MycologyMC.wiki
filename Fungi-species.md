@@ -293,38 +293,6 @@ Not edible nor distillable.
 
 Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
 
-# Other fungi
-## Leccinum fertilis
-![2023-02-06_23 48 28](url.png)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
-
-## PHANTOM_FUNGUS (not yet developed)
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required
-- Grows in:
-
-Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
-
-# Edible fungi
-## SUGAR_FUNGUS
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Can be cooked into sugar or brewed to obtain speed potions.
-
 # Materials fungi
 ## Polyporus ligneus
 ![2023-02-06_23 48 28](url.png)
@@ -395,6 +363,38 @@ Can be cooked to obtain .....
 - Grows in:
 
 Can be cooked to obtain slime balls.
+
+# Other fungi
+## Leccinum fertilis
+![2023-02-06_23 48 28](url.png)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
+
+## PHANTOM_FUNGUS (not yet developed)
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost:
+- Light level required:
+- Terrain required
+- Grows in:
+
+Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
+
+# Edible fungi
+## SUGAR_FUNGUS
+![2023-02-06_23 48 28](url.png)
+- Spreading:
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Can be cooked into sugar or brewed to obtain speed potions.
 
 # Minerals fungi
 ## Leccinum carbonis
