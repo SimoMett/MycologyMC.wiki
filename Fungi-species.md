@@ -367,16 +367,6 @@ Can be cooked to obtain slime balls.
 
 Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
 
-## PHANTOM_FUNGUS (not yet developed)
-![2023-02-06_23 48 28](url.png)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required
-- Grows in:
-
-Not edible. Can be used in a brewing stand as a substitute to phantom membranes.
-
 # Minerals fungi
 ## Leccinum carbonis
 ![2025-06-23_20 56 26](https://github.com/user-attachments/assets/d6f7ce28-80c1-4d52-90ee-5727c3f39710)
