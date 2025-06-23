@@ -356,17 +356,6 @@ Can be cooked to obtain .....
 
 Can be cooked to obtain slime balls.
 
-# Other fungi
-## Leccinum fertilis
-![2025-06-23_20 50 37](https://github.com/user-attachments/assets/31e1f08e-59d0-49ea-a814-d2319f4f8a26)
-- Spreading: 
-- Spread boost: 
-- Light level required: 
-- Terrain required: 
-- Grows in: 
-
-Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
-
 # Minerals fungi
 ## Leccinum carbonis
 ![2025-06-23_20 56 26](https://github.com/user-attachments/assets/d6f7ce28-80c1-4d52-90ee-5727c3f39710)
@@ -773,6 +762,16 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 - Grows in: 
 
 ...
+
+## Leccinum fertilis
+![2025-06-23_20 50 37](https://github.com/user-attachments/assets/31e1f08e-59d0-49ea-a814-d2319f4f8a26)
+- Spreading: 
+- Spread boost: 
+- Light level required: 
+- Terrain required: 
+- Grows in: 
+
+Not edible nor distillable. When planted, its spores help nearby crops to grow faster.
 
 # Mutant branch
 
