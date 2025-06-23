@@ -147,7 +147,7 @@ No one has been able to take a picture of it yet. Whoever tried got blinded.
 - Grows in: End dimension
 
 ## Boletellus choruum
-![2025-06-23_21 32 00](https://github.com/user-attachments/assets/a2310237-77db-47b5-bf2f-6fc9b75d1439)
+![2025-06-23_21 39 02](https://github.com/user-attachments/assets/d30c09af-d540-4ad3-a472-afa4cfb3f055)
 - Spreading:
 - Spread boost: 
 - Light level required:
@@ -480,7 +480,7 @@ Can be put in a furnace to get a quartz shard.
 # Benefic branch
 
 ## Lactarius delicious
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 48 10](https://github.com/user-attachments/assets/b9df7491-4072-439e-8288-11625887632f)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -500,7 +500,7 @@ Can be put in a furnace to get a quartz shard.
 Can be cooked into sugar or brewed to obtain speed potions.
 
 ## Noble boletus squisitus
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 49 19](https://github.com/user-attachments/assets/39792ef2-2c3f-4fe2-9bcb-c2d7b867118d)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -510,7 +510,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Boletus salubrium
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 49 36](https://github.com/user-attachments/assets/e0d72bbf-032d-4614-a4f0-201108772b7c)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -520,7 +520,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Suillus roborans
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 50 20](https://github.com/user-attachments/assets/6761f9bf-a384-4d33-b558-9ba6f35ff0dc)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -530,7 +530,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Lactarius agilis
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 50 39](https://github.com/user-attachments/assets/a75fdea0-a1fa-4996-943d-72f5b4b2422f)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -540,7 +540,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Craterellus cornucopioides
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 50 55](https://github.com/user-attachments/assets/7b0735f0-5609-4079-9077-ef896ffeca16)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -552,7 +552,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 # Alcoholic branch
 
 ## Hygrocybe saccharoidis
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 52 55_2](https://github.com/user-attachments/assets/50d35b4f-07da-454a-9f90-df9cea4c28ef)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -562,7 +562,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Coprinus ebrius
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 53 13](https://github.com/user-attachments/assets/c6d7323f-5cbf-4bdd-9958-bf5261f3cf86)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -572,7 +572,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Cortinarius venenatus
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 54 15](https://github.com/user-attachments/assets/c298c303-5540-4f74-8896-a6f24ee7ba7a)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -584,7 +584,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 # Toxic branch
 
 ## Xerocomus exhaustus
-![2025-06-23_20 57 25](url)
+![2025-06-23_21 55 39](https://github.com/user-attachments/assets/eba30f47-0189-4342-9bbc-8516d7284d10)
 - Spreading:
 - Spread boost:
 - Light level required:
