@@ -596,7 +596,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 # Psico branch
 
 ## Hygrophorus medens
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 26 28](https://github.com/user-attachments/assets/92bbdeb2-ad09-4083-9b8e-ae617c87c106)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -606,7 +606,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Ovulus pavoris
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 26 38](https://github.com/user-attachments/assets/31837d9a-d1d6-4d17-8f06-2390a01addc4)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -616,7 +616,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Psilocybe baeocystis
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 26 51](https://github.com/user-attachments/assets/ac9fb96f-8f0b-4666-91aa-abe696324c78)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -626,7 +626,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 ...
 
 ## Tricholomopsis sensibilis
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 27 02](https://github.com/user-attachments/assets/fd454fc2-7f51-4128-ac7c-ee659cc3d41c)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -638,7 +638,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 # Environmental branch
 
 ## Galerina gelans
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 27 13](https://github.com/user-attachments/assets/338d98ab-039c-41ca-aba0-83c9c1ef9ad2)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -650,7 +650,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 # Nether branch
 
 ## Boletellus fulgens
-![2023-02-06_23 48 28](url.png)
+![2025-06-24_18 31 39](https://github.com/user-attachments/assets/bf59d362-fdad-476a-84d6-c6fb55f16055)
 - Spreading: 
 - Spread boost: 
 - Light level required:
@@ -660,7 +660,7 @@ Can be cooked into sugar or brewed to obtain speed potions.
 Can be burnt in a furnace to get blazing powder.
 
 ## Amanita lacrimosa
-![2025-06-23_20 57 25](url)
+![2025-06-24_18 32 43](https://github.com/user-attachments/assets/adb11b9b-290c-437a-a5b7-a14f86c80c8a)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -670,7 +670,7 @@ Can be burnt in a furnace to get blazing powder.
 ...
 
 ## Sarcosphaera arescens
-![2023-02-06_23 48 28](url.png)
+![2025-06-24_18 33 07](https://github.com/user-attachments/assets/447bd481-4b9a-49c6-bc14-fb0949120cd2)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
