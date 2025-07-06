@@ -468,7 +468,7 @@ Can be put in a furnace to get a small diamond.
 Can be put in a furnace to get a small emerald shard.
 
 ## Bolbitius silex
-![2023-02-06_23 48 28](url.png)
+![2025-07-06_13 55 19](https://github.com/user-attachments/assets/b4269d64-a84a-4d88-a2b1-b8bf41bdce56)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -682,7 +682,8 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 # End branch
 
 ## Tricholomopsis evanescens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 00 36](https://github.com/user-attachments/assets/c5f1bc12-efc4-4935-aef6-38523b8e0ee1)
+
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -692,7 +693,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Chalciporus rapiens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 00 46](https://github.com/user-attachments/assets/c98078d4-eaab-4bbc-a17c-20e070d895a2)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -702,7 +703,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Ovulus expeditus
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 01 02](https://github.com/user-attachments/assets/6281a3db-9b5a-4422-8f68-bdde2e65b32e)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -712,7 +713,8 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Bolbitius dirigens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 01 09](https://github.com/user-attachments/assets/9cc866cd-de09-41d4-b800-dca639a349e2)
+
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -744,16 +746,6 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Suillus florens
-![2025-06-23_20 57 25](url)
-- Spreading:
-- Spread boost:
-- Light level required:
-- Terrain required:
-- Grows in: 
-
-...
-
-## leccinum fertilis
 ![2025-06-23_20 57 25](url)
 - Spreading:
 - Spread boost:
