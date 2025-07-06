@@ -8,7 +8,7 @@
 - Grows in: 
 
 ## Lactarius virens
-![2023-02-06_23 48 28](url.png)
+![2025-07-06_14 51 32](https://github.com/user-attachments/assets/0145d407-d0a4-4cd2-92ec-46f09f96911c)
 - Spreading:
 - Spread boost:
 - Light level required:
