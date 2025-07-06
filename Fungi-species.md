@@ -822,7 +822,8 @@ Can be put in a furnace to get glowstone dust.
 # Existential branch
 
 ## Galerina peritia
-![2023-05-17_21 06 52](https://github.com/SimoMett/MycologyMC/assets/22682162/f4b66be3-8104-4c6d-9c8d-dc50cb8ce816)
+![2025-07-06_14 25 57](https://github.com/user-attachments/assets/0e1a5d77-f659-4437-a89a-2506bd8ec257)
+
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -832,7 +833,7 @@ Can be put in a furnace to get glowstone dust.
 Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 
 ## Agaricus fortunatus
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 26 03](https://github.com/user-attachments/assets/30a5e513-82be-420d-84f8-ac505b2ffe24)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -842,7 +843,8 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 ...
 
 ## Chalciporus studens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 32 55](https://github.com/user-attachments/assets/0f45e169-88d4-4403-aa2b-8a2fd6d40929)
+
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -852,7 +854,7 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 ...
 
 ## Russula docta
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 26 21](https://github.com/user-attachments/assets/34eaa4dc-fa56-426d-a797-61b5fab7357d)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -864,7 +866,8 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 # Magic fungi
 
 ## Lactarius curans
-![2023-05-17_21 06 52](url)
+![2025-07-06_14 30 43](https://github.com/user-attachments/assets/b0f03628-10c4-463d-b9f5-7ba6b177e238)
+
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -872,7 +875,8 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 - Grows in: 
 
 ## Polyporus exsceletro
-![2023-05-17_21 06 52](url)
+![2025-07-06_14 30 47](https://github.com/user-attachments/assets/9e05dd7f-13e0-4db7-b3d7-23d0bce3ddeb)
+
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -880,7 +884,8 @@ Not edible. Can be distilled in a brewing stand to get a bottle o' enchanting.
 - Grows in: 
 
 ## Boletus parcens
-![2023-05-17_21 06 52](url)
+![2025-07-06_14 30 54](https://github.com/user-attachments/assets/e3056ffa-5ad5-4370-845f-5b7861491371)
+
 - Spreading: 
 - Spread boost: 
 - Light level required: 
