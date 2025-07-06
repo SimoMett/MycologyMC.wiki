@@ -726,7 +726,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 # Nature branch
 
 ## Craterellus cacao
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 04 26](https://github.com/user-attachments/assets/fb872f3c-8d49-43ca-a525-9a11b7f8450b)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -736,7 +736,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Imlera agricola
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 04 39](https://github.com/user-attachments/assets/95606739-f6e1-4367-90fe-20c43c3514f7)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -746,7 +746,7 @@ WARNING Lethal! Use with a filtered mask. Its spores give withering effect.
 ...
 
 ## Suillus florens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 04 47](https://github.com/user-attachments/assets/52d284a1-6ae8-4e08-b9fc-0a2133ab5b9f)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -778,7 +778,7 @@ Not edible nor distillable. When planted, its spores help nearby crops to grow f
 Not edible nor distillable. When planted, its colorful spores change the wool color of nearby sheeps.
 
 ## Cordyceps malignus
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 05 21](https://github.com/user-attachments/assets/8d5e1aa9-cffa-4a1b-9b12-47d70f430e0b)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -788,7 +788,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 ...
 
 ## Pleurotus carnivorus
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 05 36](https://github.com/user-attachments/assets/0b6d570d-12ee-47bb-92df-d82382b9ae04)
 - Spreading:
 - Spread boost:
 - Light level required:
@@ -800,7 +800,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 # Energetic branch
 
 ## Galerina luminosa
-![2023-02-06_23 48 28](url.png)
+![2025-07-06_14 19 20](https://github.com/user-attachments/assets/5fa7a545-8140-4a07-b679-9590e3440f4b)
 - Spreading: 
 - Spread boost: 
 - Light level required: 
@@ -810,7 +810,7 @@ Not edible nor distillable. When planted, its colorful spores change the wool co
 Can be put in a furnace to get glowstone dust.
 
 ## Polyporus irruens
-![2025-06-23_20 57 25](url)
+![2025-07-06_14 19 25](https://github.com/user-attachments/assets/8b70122d-7272-4e4a-a815-169033bc14e3)
 - Spreading:
 - Spread boost:
 - Light level required:
